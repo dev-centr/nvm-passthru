@@ -1,0 +1,15 @@
+*
+!.gitignore
+!.github/
+!.github/**
+!CHANGELOG*
+!LICENSE*
+!README*
+!dub.sdl
+!dub.json
+!source/
+!source/**
+!tests/
+!tests/**
+!tools/
+!tools/**
